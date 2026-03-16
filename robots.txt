@@ -1,0 +1,110 @@
+# westsame.com — robots.txt
+# All automated access is prohibited.
+# Crawling, indexing, scraping, and AI training are not permitted.
+
+# ── Catch-all: block every crawler not listed individually ────────────
+User-agent: *
+Disallow: /
+
+# ── OpenAI ────────────────────────────────────────────────────────────
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /
+
+# ── Anthropic ─────────────────────────────────────────────────────────
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+# ── Google (AI extensions) ────────────────────────────────────────────
+User-agent: Google-Extended
+Disallow: /
+
+# ── Microsoft / Bing ──────────────────────────────────────────────────
+User-agent: Bingbot
+Disallow: /
+
+# ── Perplexity ────────────────────────────────────────────────────────
+User-agent: PerplexityBot
+Disallow: /
+
+# ── Apple ─────────────────────────────────────────────────────────────
+User-agent: Applebot
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+# ── Amazon ────────────────────────────────────────────────────────────
+User-agent: Amazonbot
+Disallow: /
+
+# ── Meta / Facebook ───────────────────────────────────────────────────
+User-agent: FacebookBot
+Disallow: /
+
+# ── ByteDance / TikTok ────────────────────────────────────────────────
+User-agent: Bytespider
+Disallow: /
+
+# ── Cohere ────────────────────────────────────────────────────────────
+User-agent: cohere-ai
+Disallow: /
+
+# ── Common Crawl (used for LLM training datasets) ─────────────────────
+User-agent: CCBot
+Disallow: /
+
+# ── You.com ───────────────────────────────────────────────────────────
+User-agent: YouBot
+Disallow: /
+
+# ── Diffbot ───────────────────────────────────────────────────────────
+User-agent: Diffbot
+Disallow: /
+
+# ── ImagesiftBot ──────────────────────────────────────────────────────
+User-agent: ImagesiftBot
+Disallow: /
+
+# ── SEO crawlers (commercial data harvesting) ─────────────────────────
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: DataForSeoBot
+Disallow: /
+
+# ── Wayback Machine / Internet Archive ────────────────────────────────
+User-agent: ia_archiver
+Disallow: /
+
+# ── Scrapers & generic harvesters ─────────────────────────────────────
+User-agent: PetalBot
+Disallow: /
+
+User-agent: YandexBot
+Disallow: /
+
+User-agent: BaiduSpider
+Disallow: /
+
+# No sitemap — this site is intentionally not indexed.
