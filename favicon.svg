@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35 30 250 230">
+  <defs>
+    <!-- Visor glass -->
+    <radialGradient id="fvg" cx="32%" cy="28%" r="74%">
+      <stop offset="0%"   stop-color="#b3e5fc" stop-opacity="0.78"/>
+      <stop offset="55%"  stop-color="#0288d1" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#01579b" stop-opacity="0.82"/>
+    </radialGradient>
+    <!-- Fur -->
+    <radialGradient id="ffg" cx="38%" cy="32%" r="65%">
+      <stop offset="0%"   stop-color="#6d4c41"/>
+      <stop offset="100%" stop-color="#1a0a05"/>
+    </radialGradient>
+    <!-- Helmet halo -->
+    <radialGradient id="fhg" cx="50%" cy="44%" r="56%">
+      <stop offset="0%"   stop-color="#4fc3f7" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0d47a1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Subtle glow halo (optional, adds depth) -->
+  <ellipse cx="160" cy="150" rx="105" ry="110" fill="url(#fhg)"/>
+
+  <!-- Ears (drawn before helmet so helmet overlaps them naturally) -->
+  <ellipse cx="62"  cy="150" rx="23" ry="30" fill="#3e2723"/>
+  <ellipse cx="258" cy="150" rx="23" ry="30" fill="#3e2723"/>
+  <ellipse cx="62"  cy="150" rx="13" ry="18" fill="#6d4038"/>
+  <ellipse cx="258" cy="150" rx="13" ry="18" fill="#6d4038"/>
+
+  <!-- Helmet shell -->
+  <circle cx="160" cy="150" r="93" fill="#080e1a" stroke="#4fc3f7" stroke-width="4"/>
+
+  <!-- Fur -->
+  <ellipse cx="160" cy="158" rx="70" ry="74" fill="url(#ffg)"/>
+
+  <!-- Brow ridge -->
+  <ellipse cx="160" cy="106" rx="54" ry="25" fill="#4a2c2a"/>
+
+  <!-- Visor glass -->
+  <ellipse cx="160" cy="150" rx="72" ry="63" fill="url(#fvg)"/>
+  <ellipse cx="160" cy="150" rx="72" ry="63" fill="none" stroke="#90caf9" stroke-width="2.8"/>
+
+  <!-- Visor glare -->
+  <ellipse cx="124" cy="120" rx="17" ry="7"  fill="white" opacity="0.22" transform="rotate(-35,124,120)"/>
+  <ellipse cx="115" cy="136" rx="6.5" ry="3" fill="white" opacity="0.16" transform="rotate(-35,115,136)"/>
+
+  <!-- Eye sockets -->
+  <circle cx="133" cy="143" r="17" fill="#0a0503"/>
+  <circle cx="187" cy="143" r="17" fill="#0a0503"/>
+  <!-- Eye whites -->
+  <circle cx="133" cy="143" r="6"  fill="white" opacity="0.92"/>
+  <circle cx="187" cy="143" r="6"  fill="white" opacity="0.92"/>
+  <!-- Pupils -->
+  <circle cx="133" cy="143" r="4"  fill="#020101"/>
+  <circle cx="187" cy="143" r="4"  fill="#020101"/>
+  <!-- Sparkles -->
+  <circle cx="136" cy="140" r="1.5" fill="white" opacity="0.70"/>
+  <circle cx="190" cy="140" r="1.5" fill="white" opacity="0.70"/>
+
+  <!-- Muzzle -->
+  <ellipse cx="160" cy="178" rx="35" ry="28" fill="#6d4c41"/>
+
+  <!-- Nose -->
+  <ellipse cx="160" cy="168" rx="14" ry="10" fill="#4a2c2a"/>
+  <circle cx="152" cy="168" r="5.5" fill="#1a0a05"/>
+  <circle cx="168" cy="168" r="5.5" fill="#1a0a05"/>
+
+  <!-- Smile -->
+  <path d="M 140 186 Q 160 200 180 186"
+        fill="none" stroke="#2c1810" stroke-width="2.8" stroke-linecap="round"/>
+</svg>
